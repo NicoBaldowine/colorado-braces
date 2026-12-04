@@ -4,7 +4,6 @@ import { useTranslations } from '@/hooks/useTranslations';
 import { FaSmile, FaCheck, FaClock } from 'react-icons/fa';
 import Link from 'next/link';
 import Image from 'next/image';
-import clearAligners from '@/app/assets/clear-aligners.jpg';
 import social1 from '@/app/assets/socials/social-1.png';
 import social2 from '@/app/assets/socials/social-2.png';
 import social3 from '@/app/assets/socials/social-3.png';
@@ -67,10 +66,10 @@ export default function ClearAligners() {
             {/* Image */}
             <div className="rounded-[24px] overflow-hidden h-[500px] relative">
               <Image
-                src={clearAligners}
-                alt="Clear Aligners Benefits"
+                src="/service-images/clear-aligners-detail.jpg"
+                alt={lang === 'es' ? 'Persona sosteniendo un alineador transparente frente a su sonrisa' : 'Person holding a clear aligner in front of their smile'}
                 fill
-                className="object-cover"
+                className="object-cover object-[center_40%]"
                 sizes="(max-width: 768px) 100vw, 50vw"
                 priority
               />

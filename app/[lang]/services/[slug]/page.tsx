@@ -27,6 +27,13 @@ export default function ServiceDetailPage({ params }: { params: { lang: string; 
 
   const lang: ServiceLanguage = params.lang === 'es' ? 'es' : 'en';
   const copy = service[lang];
+  const isTeenOrthodontics = params.slug === 'teen-orthodontics';
+  const image = isTeenOrthodontics
+    ? '/service-images/teen-orthodontics-wall.jpg'
+    : serviceImages[params.slug];
+  const imageAlt = isTeenOrthodontics
+    ? (lang === 'es' ? 'Adolescente sonriendo con brackets frente a una pared blanca' : 'Teen smiling with braces in front of a white wall')
+    : serviceImageAlt[params.slug][lang];
 
   return (
     <main>
@@ -45,8 +52,8 @@ export default function ServiceDetailPage({ params }: { params: { lang: string; 
 
       <section className="mx-auto max-w-[1350px] px-4 py-16 lg:py-20">
         <div className="grid items-center gap-10 lg:grid-cols-2">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#f2f2f2] shadow-lg">
-            <Image src={serviceImages[params.slug]} alt={serviceImageAlt[params.slug][lang]} fill className={serviceImageClass(params.slug)} sizes="(max-width: 1024px) 100vw, 50vw" priority />
+          <div className={`relative overflow-hidden rounded-2xl bg-[#f2f2f2] shadow-lg ${isTeenOrthodontics ? 'aspect-square' : 'aspect-[4/3]'}`}>
+            <Image src={image} alt={imageAlt} fill className={serviceImageClass(params.slug)} sizes="(max-width: 1024px) 100vw, 50vw" priority />
           </div>
           <div>
             <h2 className="text-3xl font-bold text-slate-900">{copy.introTitle}</h2>

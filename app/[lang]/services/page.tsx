@@ -42,7 +42,7 @@ export default function ServicesPage({ params }: { params: { lang: string } }) {
         aria-label={`${copy.learn}: ${content.title}`}
       >
         <div className="relative h-48 w-full shrink-0 overflow-hidden bg-gradient-to-br from-[#d8ecf4] to-[#a8cfcb] lg:h-auto lg:w-[42%]">
-          <Image src={image} alt="" fill className={`${serviceImageClass(service.slug)} transition-transform duration-300 group-hover:scale-[1.03] ${service.slug === 'adult-orthodontics' ? 'group-hover:scale-[1.45]' : ''}`} sizes="(max-width: 1024px) 100vw, 35vw" />
+          <Image src={image} alt="" fill className={`${serviceImageClass(service.slug)} transition-transform duration-300 group-hover:scale-[1.03]`} sizes="(max-width: 1024px) 100vw, 35vw" />
         </div>
         <div className="flex flex-1 flex-col p-6 lg:p-7">
           <h3 className="mb-3 text-xl font-bold text-slate-900 lg:text-2xl">{content.title}</h3>

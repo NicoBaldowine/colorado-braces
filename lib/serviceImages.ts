@@ -21,9 +21,7 @@ export const serviceImages: Record<string, StaticImageData | string> = {
 export const serviceImageClass = (slug: string) =>
   slug === 'snoring-sleep-apnea'
     ? 'object-contain bg-[#f2f2f2]'
-    : slug === 'adult-orthodontics'
-      ? 'object-cover scale-[1.4]'
-      : 'object-cover';
+    : 'object-cover';
 
 export const serviceImageAlt: Record<string, { en: string; es: string }> = {
   nightguards: { en: 'Clear custom nightguard', es: 'Protector nocturno transparente hecho a medida' },

@@ -59,7 +59,7 @@ export function localizedMetadata(
 export const seoCopy = {
   home: {
     en: {
-      title: 'Colorado Braces | Denver Orthodontist',
+      title: 'Colorado Braces | Denver Orthodontics',
       description: 'Orthodontic care in Denver for clear aligners, Invisalign, OrthoFX, Angel Aligners, clear braces, and traditional braces.',
     },
     es: {

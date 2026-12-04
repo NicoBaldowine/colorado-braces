@@ -4,7 +4,6 @@ import { useTranslations } from '@/hooks/useTranslations';
 import { FaStar, FaShieldAlt, FaClock } from 'react-icons/fa';
 import Link from 'next/link';
 import Image from 'next/image';
-import whitening from '@/app/assets/whitening.jpg';
 
 export default function Whitening() {
   const { t, lang } = useTranslations();
@@ -32,8 +31,8 @@ export default function Whitening() {
             {/* Image */}
             <div className="rounded-[24px] overflow-hidden h-[500px] relative">
               <Image
-                src={whitening}
-                alt="Teeth Whitening Benefits"
+                src="/service-images/whitening-detail.jpg"
+                alt={lang === 'es' ? 'Sonrisa con dientes blancos' : 'Smile with white teeth'}
                 fill
                 className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"

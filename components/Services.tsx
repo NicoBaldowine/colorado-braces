@@ -82,6 +82,15 @@ export default function Services() {
             </div>
           ))}
         </div>
+        <div className="mt-8 flex justify-center">
+          <Link
+            href={`/${lang}/services/`}
+            className="group inline-flex items-center gap-2 font-semibold text-[#023A65] transition-colors hover:text-[#034b82] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#023A65]"
+          >
+            {lang === 'es' ? 'Todos los servicios' : 'All Services'}
+            <span aria-hidden="true" className="text-sm transition-transform group-hover:translate-x-1">→</span>
+          </Link>
+        </div>
       </div>
     </section>
   );
